@@ -1,0 +1,1 @@
+2026-12-11 20:40:58,048 - ERROR - Invalid input: could not convert string to float: 'pytest -v'
